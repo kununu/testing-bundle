@@ -37,7 +37,7 @@
     "doctrine/doctrine-migrations-bundle": "^3.7",
     "doctrine/orm": "^3.6",
     "elasticsearch/elasticsearch": "^7.10",
-    "kununu/code-tools": "^5.2",
+    "kununu/code-tools": "^6.0",
     "matthiasnoback/symfony-dependency-injection-test": "^6.2",
     "nyholm/psr7": "^1.8",
     "opensearch-project/opensearch-php": "^2.5",
